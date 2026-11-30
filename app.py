@@ -48,6 +48,19 @@ st.markdown(
     """,
     unsafe_allow_html=True,
 )
+st.markdown(
+    """
+    <style>
+    /* Keep the top-right 3-dot menu, hide ONLY the Deploy button */
+    [data-testid="stAppDeployButton"],
+    .stAppDeployButton {
+        display: none !important;
+        visibility: hidden !important;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
 
 def normalize_color(color_value: Any) -> Tuple[float, float, float]:
     """Accept fitz color values in 0-1 or 0-255 space."""
